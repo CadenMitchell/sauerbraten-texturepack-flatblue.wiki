@@ -1,5 +1,6 @@
 **UPDATE NOTES:**
 Version 2.10.17
+
 -_Updated cursor to look more modern. Changed Several icons to improve the style._
 
 Version 3.4.17
