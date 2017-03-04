@@ -1,6 +1,6 @@
 **Note:** Before modifying the textures or files in your game make sure to close the program to prevent corrupting your game files. This should be a relatively easy modification to make even if you have no idea how to "mod."
 
-**First Things First:** To download this go to the `<>Code` section of the page and click the green button that says `Clone or download` and `click Download ZIP`. After you do this extract the `sauerbraten-texturepack-flatblue-master.zip` file to wherever you like and follow the instructions below for your operating system.
+**First Things First:** To download this go to the `<>Code` section of the page and click the green button that says `Clone or download` and click `Download ZIP`. After you do this extract the `sauerbraten-texturepack-flatblue-master.zip` file to wherever you like and follow the instructions below for your operating system.
 
 **To install this in Arch-based systems (Manjaro and Antergos are based on Arch):**
 
